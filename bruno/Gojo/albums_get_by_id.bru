@@ -1,0 +1,20 @@
+meta {
+  name: albums_get_by_id
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{protocol}}{{domain}}{{port}}/albums/:id
+  body: none
+  auth: inherit
+}
+
+params:path {
+  id: 3
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
